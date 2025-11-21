@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:id="@+id/containerPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/bg_page_rounded"
+        android:layout_above="@+id/bottomNav">
+
+        <!-- HEADER -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp">
+
+            <!-- Back Button -->
+            <ImageView
+                android:id="@+id/backBtn"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_back_green" />
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/pageTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cara Daur Ulang"
+                android:textColor="@color/ecoGreen"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_centerInParent="true" />
+
+            <!-- Recycle Icon -->
+            <ImageView
+                android:id="@+id/iconRecycle"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_recycle_green" />
+        </RelativeLayout>
+
+
+        <!-- TAB MENU -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:weightSum="5"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tabOrganik"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Organik"
+                android:textSize="13sp"
+                android:textColor="@color/ecoGreen"
+                android:background="@drawable/bg_tab_unselected"/>
+
+            <TextView
+                android:id="@+id/tabAnorganik"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Anorganik"
+                android:textSize="13sp"
+                android:textColor="@color/ecoGreen"
+                android:background="@drawable/bg_tab_unselected"/>
+
+            <TextView
+                android:id="@+id/tabB3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="B3"
+                android:textSize="13sp"
+                android:textColor="@color/ecoGreen"
+                android:background="@drawable/bg_tab_unselected"/>
+
+            <TextView
+                android:id="@+id/tabElektronik"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Elektronik"
+                android:textSize="13sp"
+                android:textColor="@color/ecoGreen"
+                android:background="@drawable/bg_tab_unselected"/>
+
+            <TextView
+                android:id="@+id/tabCampuran"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Campuran"
+                android:textSize="13sp"
+                android:textColor="@color/ecoGreen"
+                android:background="@drawable/bg_tab_unselected"/>
+
+        </LinearLayout>
+
+
+
+        <!-- DAFTAR LIST -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- CARD ITEM 1 -->
+                <LinearLayout
+                    android:id="@+id/card1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:layout_marginTop="12dp"
+                    android:padding="14dp"
+                    android:orientation="horizontal"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txtTitle1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Daur Ulang Sampah Organik"
+                            android:textColor="@color/ecoGreen"
+                            android:textStyle="bold"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/txtDesc1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Pisahkan sisa makanan, simpan di wadah tertutup, dan olah menjadi kompos."
+                            android:textColor="#555"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/btnWatch1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Tonton video"
+                            android:textStyle="bold"
+                            android:textSize="12sp"
+                            android:textColor="@color/ecoGreen" />
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:id="@+id/imgThumb1"
+                        android:layout_width="115dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_launcher_foreground"
+                        android:background="@drawable/edit_bg_rounded" />
+                </LinearLayout>
+
+                <!-- CARD ITEM 2 -->
+                <LinearLayout
+                    android:id="@+id/card2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:layout_marginTop="12dp"
+                    android:padding="14dp"
+                    android:orientation="horizontal"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txtTitle2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Manfaat Kompos untuk Tanaman"
+                            android:textColor="@color/ecoGreen"
+                            android:textStyle="bold"
+                            android:textSize="14sp" />
+
+
+                        <TextView
+                            android:id="@+id/txtDesc2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Pisahkan sisa makanan, simpan di wadah tertutup, dan olah menjadi kompos."
+                            android:textColor="#555"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/btnWatch2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Tonton video"
+                            android:textStyle="bold"
+                            android:textSize="12sp"
+                            android:textColor="@color/ecoGreen" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgThumb2"
+                        android:layout_width="115dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_launcher_foreground"
+                        android:background="@drawable/edit_bg_rounded" />
+                </LinearLayout>
+
+                <!-- CARD ITEM 3 -->
+                <LinearLayout
+                    android:id="@+id/card3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:layout_marginTop="12dp"
+                    android:padding="14dp"
+                    android:orientation="horizontal"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txtTitle3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Manfaat Kompos untuk Tanaman"
+                            android:textColor="@color/ecoGreen"
+                            android:textStyle="bold"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/txtDesc3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Pisahkan sisa makanan, simpan di wadah tertutup, dan olah menjadi kompos."
+                            android:textColor="#555"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/btnWatch3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Tonton video"
+                            android:textStyle="bold"
+                            android:textSize="12sp"
+                            android:textColor="@color/ecoGreen" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgThumb3"
+                        android:layout_width="115dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_launcher_foreground"
+                        android:background="@drawable/edit_bg_rounded" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+
+    </LinearLayout>
+
+    <!-- BOTTOM NAV -->
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>

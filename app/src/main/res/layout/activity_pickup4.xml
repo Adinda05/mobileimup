@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <!-- PUTIH MELENGKUNG -->
+    <LinearLayout
+        android:id="@+id/containerPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:layout_above="@+id/bottomNav"
+        android:background="@drawable/bg_page_rounded">
+
+        <!-- Back -->
+        <ImageView
+            android:id="@+id/backBtn"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_back_green"/>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/pageTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Penjemputan Sampah"
+            android:textColor="@color/ecoGreen"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:layout_gravity="center"/>
+
+        <!-- SCROLL -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Nama -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nama Lengkap"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/inputName"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:hint="Masukkan nama Anda"
+                    android:padding="14dp"
+                    android:textColor="@color/black"/>
+
+
+                <!-- Phone -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nomor Telp. / WhatsApp"
+                    android:layout_marginTop="18dp"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/inputPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:hint="08xxxxxxxx"
+                    android:inputType="number"
+                    android:padding="14dp"
+                    android:textColor="@color/black"/>
+
+
+                <!-- Alamat -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alamat Lengkap"
+                    android:layout_marginTop="18dp"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/inputAddress"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:hint="Masukkan alamat lengkap"
+                    android:padding="14dp"
+                    android:textColor="@color/black"/>
+
+
+                <!-- Detail Lokasi -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Detail Lokasi"
+                    android:layout_marginTop="18dp"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/inputDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:hint="Contoh: Rumah cat biru"
+                    android:padding="14dp"
+                    android:textColor="@color/black"/>
+
+
+                <!-- PERKIRAAN BERAT -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perkiraan Berat"
+                    android:layout_marginTop="18dp"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"/>
+
+                <!-- Dropdown -->
+                <RelativeLayout
+                    android:id="@+id/dropBeratBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/txtBerat"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Pilih berat sampah"
+                        android:textColor="#555"
+                        android:padding="16dp"
+                        android:gravity="center_vertical"/>
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="16dp"
+                        android:src="@drawable/ic_arrow_down"/>
+                </RelativeLayout>
+
+                <!-- LIST DROPDOWN -->
+                <LinearLayout
+                    android:id="@+id/dropListBerat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/list_bg"
+                    android:orientation="vertical"
+                    android:padding="14dp"
+                    android:visibility="gone"
+                    android:layout_marginTop="4dp">
+
+                    <TextView
+                        android:id="@+id/berat1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="> 10 kg"
+                        android:textColor="@android:color/white"
+                        android:padding="8dp"
+                        android:textSize="15sp"/>
+
+                    <TextView
+                        android:id="@+id/berat2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="5–10 kg"
+                        android:textColor="@android:color/white"
+                        android:padding="8dp"
+                        android:textSize="15sp"/>
+
+                    <TextView
+                        android:id="@+id/berat3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1–5 kg"
+                        android:textColor="@android:color/white"
+                        android:padding="8dp"
+                        android:textSize="15sp"/>
+
+                    <TextView
+                        android:id="@+id/berat4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="< 1 kg"
+                        android:textColor="@android:color/white"
+                        android:padding="8dp"
+                        android:textSize="15sp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Bottom Nav -->
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"/>
+
+</RelativeLayout>
