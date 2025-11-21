@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <!-- PUTIH MELENGKUNG -->
+    <LinearLayout
+        android:id="@+id/containerPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_page_rounded"
+        android:padding="22dp"
+        android:gravity="center_horizontal"
+        android:layout_above="@+id/bottomNav">
+
+        <!-- Back Button -->
+        <ImageView
+            android:id="@+id/backBtn"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_back_green"
+            android:layout_marginBottom="20dp"
+            android:layout_gravity="start" />
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/titleDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Penjemputan\nSelesai"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/ecoGreen"
+            android:layout_marginTop="20dp" />
+
+        <!-- ICON CHECK DALAM BULAT -->
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/btn_green_round"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/checkIcon"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:src="@drawable/ic_check"
+                app:tint="@android:color/white"
+                android:contentDescription="check icon" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- BOTTOM NAV -->
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="ecoGreen">#4D6A51</color>
+    <color name="ecoLightGreen">#D9E5D4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey">#888888</color>
+    <color name="black">#000000</color>
+    <color name="darkText">#333333</color>
+</resources>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- HEADER HIJAU (FLAT / TIDAK MELENGKUNG) -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="320dp"
+        android:background="@color/ecoGreen">
+
+        <ImageView
+            android:id="@+id/backLogin"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_back"
+            android:layout_margin="20dp" />
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello,\nSelamat Datang Kembali!"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="75dp"/>
+    </RelativeLayout>
+
+
+    <!-- PUTIH MELENGKUNG DI ATAS -->
+    <LinearLayout
+        android:id="@+id/whiteContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_white_rounded"
+        android:padding="25dp"
+        android:orientation="vertical"
+        android:layout_below="@id/header"
+        android:layout_marginTop="-55dp">
+
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/loginTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Masuk"
+                    android:textColor="@color/grey"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="25dp"/>
+
+                <!-- EMAIL -->
+                <EditText
+                    android:id="@+id/emailLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Email"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:padding="14dp"
+                    android:textColor="@color/black"
+                    android:textSize="18sp"/>
+
+                <!-- PASSWORD -->
+                <EditText
+                    android:id="@+id/passwordLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="Kata Sandi"
+                    android:inputType="textPassword"
+                    android:background="@drawable/edit_bg_rounded"
+                    android:padding="14dp"
+                    android:textColor="@color/black"
+                    android:textSize="18sp"
+                    android:layout_marginTop="15dp"/>
+
+                <!-- BUTTON MASUK -->
+                <Button
+                    android:id="@+id/btnLoginNow"
+                    android:layout_width="160dp"
+                    android:layout_height="50dp"
+                    android:text="Masuk"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:padding="0dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="25dp"
+                    android:background="@drawable/btn_green_round"/>
+
+                <!-- REDIRECT -->
+                <TextView
+                    android:id="@+id/signupRedirect"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Belum punya akun?"
+                    android:textColor="@color/grey"
+                    android:textSize="14sp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="20dp"/>
+
+                <TextView
+                    android:id="@+id/signupHere"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Daftar disini"
+                    android:textStyle="bold"
+                    android:textColor="@color/ecoGreen"
+                    android:textSize="14sp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</RelativeLayout>

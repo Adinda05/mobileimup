@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <!-- PUTIH MELENGKUNG -->
+    <LinearLayout
+        android:id="@+id/containerPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_page_rounded"
+        android:padding="22dp"
+        android:gravity="center_horizontal"
+        android:layout_above="@+id/bottomNav">
+
+        <!-- Back button -->
+        <ImageView
+            android:id="@+id/backBtn"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_marginBottom="10dp"
+            android:src="@drawable/ic_back_green" />
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/titleEstimasi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Estimasi\nPenjemputan"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="@color/ecoGreen"
+            android:layout_marginTop="16dp" />
+
+        <!-- PROGRESS BAR -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="22dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="26dp"
+            android:gravity="center_vertical">
+
+            <!-- bagian hijau tua -->
+            <View
+                android:layout_width="120dp"
+                android:layout_height="22dp"
+                android:background="@color/ecoGreen"
+                android:layout_marginEnd="5dp"
+                android:clipToOutline="true" />
+
+            <!-- bagian hijau muda -->
+            <View
+                android:layout_width="80dp"
+                android:layout_height="22dp"
+                android:background="@color/ecoLightGreen"
+                android:clipToOutline="true" />
+        </LinearLayout>
+
+        <!-- Tiba dalam -->
+        <TextView
+            android:id="@+id/tibaDalamTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginTop="24dp"
+            android:text="Tiba dalam"
+            android:textColor="#444444"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tibaDalamWaktu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10 menit"
+            android:textColor="#666666"
+            android:textSize="25sp"
+            android:layout_marginTop="6dp" />
+
+        <!-- STATUS BOX -->
+        <LinearLayout
+            android:id="@+id/statusBox"
+            android:layout_width="300dp"
+            android:layout_height="100dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginTop="40dp"
+            android:background="@color/ecoGreen"
+            android:clipToOutline="true"
+            android:elevation="4dp">
+
+            <!-- icon truk -->
+            <ImageView
+                android:id="@+id/iconTruk"
+                android:layout_width="40dp"
+                android:layout_height="43dp"
+                android:src="@drawable/ic_truck"
+                app:tint="@android:color/white"
+                android:layout_marginEnd="23dp" />
+
+            <!-- text -->
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Petugas sedang\nmenuju tempatmu"
+                android:textColor="@android:color/white"
+                android:textSize="25sp"
+                android:lineSpacingExtra="2dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- BOTTOM NAV -->
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>
